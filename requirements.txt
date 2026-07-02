@@ -1,0 +1,9 @@
+langchain
+langchain-openai
+langchain-community
+langchain-text-splitters
+streamlit
+faiss-cpu
+python-dotenv
+tiktoken
+pypdf
